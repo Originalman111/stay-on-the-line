@@ -88,6 +88,7 @@ input[type=radio]{accent-color:var(--cherry);width:20px;height:20px;flex:none;ma
 .tel{display:block;font-size:clamp(2.4rem,8vw,6.4rem);font-weight:850;font-stretch:72%;letter-spacing:-.02em;line-height:1;text-decoration:none;margin:28px 0 8px;font-variant-numeric:tabular-nums}
 footer{background:var(--ox);color:#fff}
 footer h2{font-size:1.5rem;font-stretch:100%;letter-spacing:0}
+#who{padding-bottom:28px;margin-bottom:36px;border-bottom:2px solid #8c5663;font-size:18px}#who a{font-weight:700}
 footer ol{padding-left:1.2em}footer li{margin-bottom:10px;max-width:76ch}footer p{max-width:70ch}
 @media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
 .q1{font-stretch:112%;font-weight:600}
