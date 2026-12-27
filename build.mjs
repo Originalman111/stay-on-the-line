@@ -1,0 +1,11 @@
+import {cpSync,rmSync,readFileSync,writeFileSync} from 'node:fs';
+import sharp from 'sharp';
+const site='https://'+(process.env.SITE_HOST||process.env.VERCEL_PROJECT_PRODUCTION_URL||'localhost');
+rmSync('public',{recursive:true,force:true});cpSync('src','public',{recursive:true});
+cpSync('node_modules/@fontsource-variable/archivo/files/archivo-latin-standard-normal.woff2','public/archivo.woff2');
+writeFileSync('public/index.html',readFileSync('src/index.html','utf8').replaceAll('SITE',site));
+writeFileSync('public/robots.txt',`User-agent: *\nAllow: /\nSitemap: ${site}/sitemap.xml\n`);
+writeFileSync('public/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${site}/</loc></url></urlset>`);
+await sharp('src/og.svg',{density:72}).resize(1200,630).png().toFile('public/og.png');
+await sharp('src/icon.svg',{density:220}).resize(180,180).png().toFile('public/icon.png');
+rmSync('public/og.svg');

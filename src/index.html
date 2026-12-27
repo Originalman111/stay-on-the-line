@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stay on the line</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#f4a9b8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Your bank is calling.">
+<meta property="og:description" content="Answer it, and see how long you stay on the line.">
+<meta property="og:url" content="SITE/">
+<meta property="og:image" content="SITE/og.png">
+<meta property="og:image:alt" content="A red wall telephone beside the words Your bank is calling.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="SITE/">
+<meta name="description" content="Your bank is calling. Answer it, and see how long you stay. An interactive story about phone scams, with a card for the fridge.">
+</head>
+<body>
+<a class="skip" href="#replay">Skip the call and read what happened</a>
+
+<noscript><p class="nojs">The pretend call needs JavaScript. Everything below it, including where to get help, works without it.</p></noscript>
+<header id="call" aria-label="The call">
+<nav aria-label="Main"><b>Stay on the line</b><a href="#replay">The replay</a><a href="#bill">The bill</a><a href="#card">Your card</a><a class="sos" href="#help">Get help</a><button id="snd" aria-pressed="false">Sound: off</button></nav>
+<main class="stage">
+<div class="say">
+<p id="clock">Tuesday, 2:14 in the afternoon</p>
+<h1 id="line" class="big" aria-live="polite">Your bank is calling.</h1>
+<p id="more">At least, that's the name on the screen. This is a pretend call, about two minutes long. Nothing is recorded and you can hang up whenever you like.</p>
+<div class="acts" id="acts"><button class="main" data-a="answer">Answer it</button><button data-a="ring">Let it ring</button></div>
+<button id="hang" hidden>Hang up</button>
+</div>
+<div class="visual"><canvas id="phone" role="img" aria-label="A red wall telephone, ringing. Its cord tightens as the call goes on."></canvas></div>
+</main>
+</header>
+
+<section id="replay" class="band"><div class="in">
+<h2>The same call, taken apart</h2>
+<p class="lead">Eight moves in just under an hour. Each one is small, and each one makes the next seem reasonable. Follow the cord down the page: it tightens as he does.</p>
+<div id="rope"><svg id="cord" aria-hidden="true"><path id="cb"/><path id="cf"/></svg><ol id="steps">
+<li><time>2:14</time><blockquote class="q1">“Hi, this is Daniel with your bank's fraud department. Did you just spend $1,940 at a store in Houston?”</blockquote><div><h3>He gets your first no</h3><p>The only honest answer is no. Now the two of you are fixing a mistake together, and you've stopped wondering who he is.</p><p class="do">A caller can make any name or number show on your screen.</p><p class="note"><a href="#s5">Source: FTC</a></p></div></li>
+<li><time>2:15</time><blockquote class="q2">“I didn't think so. You did the right thing picking up. I can hold the next two charges while we're talking.”</blockquote><div><h3>He becomes the helper</h3><p>The thief is a stranger in Houston. Daniel is the one protecting you, and his protection lasts exactly as long as the call does.</p><p class="do">Your bank can block a charge without you on the phone.</p></div></li>
+<li><time>2:17</time><blockquote class="q3">“This may be someone at your branch. So for now, please don't discuss it with anyone. Not even family.”</blockquote><div><h3>He removes your witnesses</h3><p>Anyone who might say “wait a minute” is now a suspect, or a risk to the case.</p><p class="do">Being told to keep it secret is a reason to tell someone.</p><p class="note"><a href="#s1">Source: FTC, page 34</a></p></div></li>
+<li><time>2:19</time><blockquote class="q4">“You want proof? Good, you should. Read me the number on your screen. Now look at the back of your card.”</blockquote><div><h3>He passes a test he wrote</h3><p>You were right to doubt him, and he used it. The number on your screen was faked to match your card, so comparing them proves nothing.</p><p class="do">Looking isn't the test. Dialing the number on your card yourself is.</p><p class="note"><a href="#s5">Source: FTC</a></p></div></li>
+<li><time>2:24</time><blockquote class="q5">“If you hang up, the hold comes off and I can't get your money back. Are you still with me?”</blockquote><div><h3>He makes hanging up feel dangerous</h3><p>Everything turns here. Hanging up would end this at once, so it has to become the thing you're most afraid of.</p><p class="do">“Don't hang up” is the sign. Hang up.</p><p class="note"><a href="#s4">Source: FTC</a></p></div></li>
+<li><time>2:31</time><blockquote class="q6">“The safest thing is to move your savings into a protected account. I'll stay with you the whole way. Is your car outside?”</blockquote><div><h3>He turns your caution into the theft</h3><p>You're now taking your own money out of the bank in order to keep it safe. He won't have to break in to anything.</p><p class="do">Nobody honest asks you to move money to protect it.</p><p class="note"><a href="#s1">Source: FTC, page 33</a></p></div></li>
+<li><time>2:52</time><blockquote class="q7">“Keep me on the line in your pocket. If the teller asks, say it's for home repairs. They have to ask. You don't have to tell them.”</blockquote><div><h3>He writes your lines</h3><p>The teller is the last person who could stop this, so he's rehearsed you for her. It sounds like a formality.</p><p class="do">Anyone who tells you to lie to your bank is stealing from you.</p><p class="note"><a href="#s4">Source: FTC</a></p></div></li>
+<li><time>3:10</time><blockquote class="q8">“That's a lot of cash. Is everything all right?”</blockquote><div><h3>One person looks up</h3><p>She doesn't know anything. She only asked. But it's the first voice in an hour that isn't his, and the cord goes slack.</p><p class="do">Ask the question. In one survey, about half the people someone stopped to help kept their money.</p><p class="note"><a href="#s3">Source: FINRA Foundation</a></p></div></li>
+</ol></div>
+</div></section>
+
+<section id="bill" class="band"><div class="in">
+<div class="top"><h2>What the calls cost</h2><p>These are United States figures for 2025, for people aged 60 and over. They count only what someone was willing to report, which is the most important thing to know about them.</p></div>
+<div class="fig"><h3>The typical loss is five times bigger when it starts with a phone call</h3>
+<div class="bar"><i class="hot full"></i><span><b>$3,000</b>median loss when it began with a phone call</span></div>
+<div class="bar"><i class="fifth"></i><span><b>$599</b>median loss when it began on social media</span></div>
+<p>Social media scams still take more in total, and there are more of them. <a href="#s1">Source: FTC, page 29</a></p></div>
+<div class="fig"><h3>Nobody knows the real total, because people don't tell anyone</h3>
+<div class="range" role="img" aria-label="Bar from zero to 119.5 billion dollars. About 3 billion was reported. The estimate runs from 13.3 to 119.5 billion."><i></i><u></u></div>
+<div class="key"><p><b>$3 billion</b>is what older adults reported to the FTC</p><p><b>$13.3 billion</b>is the FTC's cautious estimate of what they lost</p><p><b>$119.5 billion</b>is its estimate if most losses go unreported</p></div>
+<p>The gap between those two estimates is $106 billion. Part of it is people deciding not to say anything. <a href="#s1">Source: FTC, pages 20, 21 and 32</a></p></div>
+<div class="two">
+<div class="fig"><h3>A stranger's question can stop it, about half the time</h3><p>In a 2019 survey of people who had reported scams, 51% of those who had someone step in, such as a cashier or a teller, avoided losing money. That is good news and a warning: interruption helps, and it isn't enough by itself. <a href="#s3">Source: FINRA Foundation</a></p></div>
+<div class="fig"><h3>201,000 people over 60 went to the FBI</h3><p>Together they reported losing more than $7.7 billion to online crime of every kind. This is a separate count from the FTC's, so the two shouldn't be added. <a href="#s2">Source: FBI</a></p></div>
+</div></div></section>
+
+<section id="card" class="band"><div class="in">
+<h2>Put this by the phone</h2>
+<p>You won't out-argue a practiced caller while your heart is going. Decide now, on a calm day, what you'll say and who you'll call. Then you only have to read it out.</p>
+<div class="make">
+<form id="form" autocomplete="off">
+<fieldset><legend>What will you say before you hang up?</legend>
+<label><input type="radio" name="say" id="say1" value="I'll call the number on my card. Goodbye." checked>I'll call the number on my card. Goodbye.</label>
+<label><input type="radio" name="say" id="say2" value="I never decide on the same day. Goodbye.">I never decide on the same day. Goodbye.</label>
+<label><input type="radio" name="say" id="say3" value="No, thank you. Goodbye.">No, thank you. Goodbye.</label></fieldset>
+<div class="pair"><label>Who will you call first?<input type="text" id="n1" maxlength="40"></label><label>Their number<input type="tel" id="t1" maxlength="24"></label>
+<label>And if they're out?<input type="text" id="n2" maxlength="40"></label><label>Their number<input type="tel" id="t2" maxlength="24"></label></div>
+<label>A question only your family could answer<input type="text" id="q" maxlength="90"></label>
+<p class="note">Voices can be copied now, so a caller who sounds like your grandson should be able to answer this. Keep the answer off the card.</p>
+<p class="note">What you type stays in this browser. It isn't sent anywhere. <button type="button" id="clear">Clear it</button></p>
+</form>
+<div class="out"><div id="prev" aria-live="off"><h3>Hang up first.</h3><dl id="dl"></dl></div>
+<div class="row"><button class="btn" id="save">Save as a picture</button><button class="btn" id="print">Print it</button><button class="btn" id="copy">Copy the words</button><span id="said" role="status"></span></div></div>
+</div></div></section>
+
+<section id="help" class="band"><div class="in">
+<h2>If it has already happened</h2>
+<p>You were worked on by somebody who does this all day. Moving quickly matters more than how it happened, and telling one person is the hardest and most useful part.</p>
+<a class="tel" href="tel:+18333728311">833-372-8311</a>
+<p>National Elder Fraud Hotline, run by the US Department of Justice. Free, Monday to Friday, 10 to 6 Eastern, in English, Spanish and other languages. Call them; scammers have posed as this hotline too, so don't trust a call that claims to come from it. <a href="#s6">Source: Office for Victims of Crime</a></p>
+<div class="cols">
+<div><h3>For you, today</h3><ol>
+<li>Call your bank at the number printed on your card. Ask for the fraud team and ask what can still be stopped.</li>
+<li>If you gave out a password or a code, or let someone onto your computer, tell the bank that as well, and change the password from a different device.</li>
+<li>Report it at <a href="https://reportfraud.ftc.gov">ReportFraud.ftc.gov</a> and <a href="https://www.ic3.gov">ic3.gov</a>.</li>
+<li>Expect a second call offering to recover the money for a fee. That one is a scam too.</li></ol></div>
+<div><h3>For someone you love, right now</h3><ul>
+<li>If they're on the phone, sit down with them. Ask them to put it down for ten minutes. A real bank will still be there.</li>
+<li>Don't start with "it's a scam". They may have been told somebody would say exactly that. Try "let's call the bank together".</li>
+<li>Afterwards, be the person it was safe to tell. Blame is what keeps the next one quiet.</li></ul>
+<button class="btn" id="send">Send them this page</button> <span id="sent" role="status"></span></div>
+</div></div></section>
+<footer class="band"><div class="in">
+<h2>Where this comes from</h2>
+<p>Daniel, the bank and this call are invented. His moves follow the patterns described in the sources below. The advice in "For someone you love" is ours, not an agency's, and so is any line without a source beside it. This is an independent project, not connected to any bank or government agency.</p>
+<p>There are no ads, cookies or trackers here.</p>
+<ol>
+<li id="s1">Federal Trade Commission, <a href="https://www.ftc.gov/system/files/ftc_gov/pdf/2026-older-adults-report-10192026.pdf">Protecting Older Consumers 2025–2026</a>, October 19, 2026.</li>
+<li id="s2">Federal Bureau of Investigation, <a href="https://www.fbi.gov/news/stories/scammers-target-older-adult-victims">Scammers Target Older Adult Victims</a>, using 2025 Internet Crime Complaint Center data.</li>
+<li id="s3">FINRA Investor Education Foundation, <a href="https://finra.org/media-center/newsreleases/2019/new-fraud-research-low-financial-literacy-levels-and-social">Exposed to Scams research release</a>, 2019.</li>
+<li id="s4">FTC Consumer Advice, <a href="https://consumer.ftc.gov/node/84839">what scammers say</a>.</li>
+<li id="s5">FTC Consumer Advice, <a href="https://consumer.ftc.gov/articles/phone-scams">Phone Scams</a>.</li>
+<li id="s6">Office for Victims of Crime, <a href="https://ovc.ojp.gov/program/stop-elder-fraud/providing-help-restoring-hope">National Elder Fraud Hotline</a>.</li></ol>
+<p class="links"><a href="#call">Back to the phone</a><a href="#replay">The replay</a><a href="#bill">The bill</a><a href="#card">Your card</a><a href="#help">Get help</a></p>
+</div></footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+{"name":"stay-on-the-line","private":true,"scripts":{"build":"node build.mjs"},"dependencies":{"@fontsource-variable/archivo":"6.0.0","sharp":"0.35.6"}}
