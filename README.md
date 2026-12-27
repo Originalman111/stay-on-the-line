@@ -1,4 +1,4 @@
-# Stay on the line
+# Hang up first
 
 An interactive story about bank-impersonation phone calls. Plain HTML, CSS and JavaScript, with a small build step.
 
@@ -8,7 +8,7 @@ Import this repo at vercel.com/new and press Deploy. `vercel.json` already holds
 
 ## Add your domain
 
-Add it in the Vercel project under Domains, then deploy again so the link preview and sitemap use the new address. To force an address, set the environment variable `SITE_HOST`, for example `stayontheline.org`.
+Add it in the Vercel project under Domains, then deploy again so the link preview and sitemap use the new address. To force an address, set the environment variable `SITE_HOST`, for example `hangupfirst.org`.
 
 ## Change it
 

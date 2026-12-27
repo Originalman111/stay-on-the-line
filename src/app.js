@@ -181,7 +181,7 @@ function picture(){const c=document.createElement('canvas'),x=c.getContext('2d')
   return new Promise(r=>c.toBlob(r,'image/png'))}
 $('save').onclick=async()=>{const a=document.createElement('a');a.href=URL.createObjectURL(await picture());a.download='hang-up-first.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5e3);$('said').textContent='Saved.'};
 $('print').onclick=()=>print();
-$('send').onclick=async()=>{const url=location.origin+'/',d={title:'Stay on the line',text:'This pretend phone call shows how bank scams work. Try it, then fill in the card at the end.',url};
+$('send').onclick=async()=>{const url=location.origin+'/',d={title:'Hang up first',text:'This pretend phone call shows how bank scams work. Try it, then fill in the card at the end.',url};
   if(navigator.share)try{return await navigator.share(d)}catch(e){if(e.name=='AbortError')return}
   try{await navigator.clipboard.writeText(url);$('sent').textContent='Link copied. Paste it into a message.'}catch{$('sent').textContent='Send them this address: '+url}};
 }
